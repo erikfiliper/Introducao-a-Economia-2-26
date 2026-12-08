@@ -1,8 +1,8 @@
 # Tá Caro? — Roteiro de apresentação
-**Erik Filipe Rodrigues Pereira · Introdução à Economia · cerca de 3 minutos**
+**Erik Filipe Rodrigues Pereira · Introdução à Economia · cerca de 4 minutos**
 
 ## 0:00–0:25 · Convide a turma a decidir
-**Na tela:** abra o jogo e selecione **MVP · 3 dias**.
+**Na tela:** clique em **Apresentar à turma**. A campanha percorre os cinco dias. Use **Concluir dia automaticamente** quando quiser avançar para os números.
 
 “Imagina que hoje eu montei uma barraca de limonada aqui em Januária. Tenho R$ 120 no caixa e cada copo custa R$ 2 para preparar. Antes de saber quem vai aparecer, preciso tomar duas decisões. Quanto cobrar? E quantos copos fazer? O intuito do jogo é descobrir como essas escolhas afetam a procura, as vendas e o lucro.”
 
@@ -23,7 +23,13 @@
 
 **Clique em “E se eu mudasse a decisão?” e mova apenas a produção até 44.** “Agora aparecem R$ 176 de lucro. São R$ 64 a mais. Cada um dos 16 copos adicionais deixa R$ 4 depois do custo. Esse teste mostra o que poderia ter acontecido e preserva o resultado da partida.”
 
-## 2:30–3:00 · Feche com o gráfico
-**Faça:** volte à partida e abra o relatório. Aponte os dias 2 e 3 na coluna de R$ 6 do gráfico.
+## 2:30–3:00 · Dia 4 — o concorrente mudou o mercado
+Mantenha **R$ 6 e 28 copos**. Peça à turma que estime a sobra antes de abrir a barraca. Com a promoção do vizinho, a procura cai para 16. A receita é R$ 96 e a produção custa R$ 56. Sobram 12 copos e o lucro é R$ 40.
 
-“Esses dois pontos têm o mesmo preço e procuras diferentes. O que mudou foi o calor. No MVP, os três dias somaram R$ 264 de lucro. A versão final acrescenta uma promoção de suco no quiosque vizinho e uma feira na praça. O desafio é decidir quanto produzir quando o mercado pode mudar.”
+## 3:00–3:30 · Dia 5 — a feira
+Escolha **R$ 7 e 20 copos**. A praça demanda 30 e são vendidos 20. Mostre como a barraca cumpriu a missão de ganhar R$ 100, mesmo com dez pedidos sem atendimento.
+
+## 3:30–4:00 · Fechamento
+Abra o relatório e aponte os dias 2, 3 e 4 no gráfico. Todos tiveram preço de R$ 6, com procuras de 28, 44 e 16. Os cinco dias somaram R$ 652 de receita e R$ 248 de custo. O lucro de R$ 404 explica por que o caixa terminou em R$ 524.
+
+Para mostrar a implementação, escolha um dia e abra **Ver cálculo → Implementação**. O formulário valida a decisão, o JavaScript calcula a rodada e o histórico alimenta o gráfico.
